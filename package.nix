@@ -11,12 +11,12 @@
 let
   releases = {
     x86_64 = {
-      version = "cachyos-11.0-20261015-slr";
-      hash = "sha256:35e16eab636724e3ed7aa8e2dbc33eb8e102e0c63bbc28b5a39af544c75d5bd3";
+      version = "cachyos-11.0-20261203-slr";
+      hash = "sha256:d43555b50bf333244bd3c637287301a86703f8f8591d6e9dc37323be9bb1e34b";
     }; # renovate: proton-cachyos-x86_64
     x86_64_v3 = {
-      version = "cachyos-11.0-20261015-slr";
-      hash = "sha256:4f125bd7d2c724dc7d2d0553ca42f18c67022a6006e8629fe7f78d160a9ebdfb";
+      version = "cachyos-11.0-20261203-slr";
+      hash = "sha256:f351a2cb295b81ec602ada0bf56343da823c49bd8562c9680362f7058ee892e2";
     }; # renovate: proton-cachyos-x86_64_v3
   };
   release = releases.${variant} or (throw "Unsupported Proton-CachyOS variant: ${variant}");
